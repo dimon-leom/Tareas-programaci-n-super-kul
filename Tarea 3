@@ -15,6 +15,16 @@ El operador de modulo se usa para conocer el residuo de una división
 4. Programar el método find de los strings a mano. (2 puntos) Sugerencia: utilizar break cuando encuentren lo que buscan
 palabra = 'banana'
 # regresar la posición de la primera 'a'
+>>> def mi_find(cadena,caracter):
+...     for i in range(len(cadena)):
+...         if cadena[i] == caracter:
+...             return i
+...
+... palabra='banana'
+... pos=mi_find(palabra,'a')
+... print(pos)
+...
+1
 
 5. Imprimir todos los números de la siguiente lista utilizando ciclos: (4 puntos)
 lista = [ [1], [1,2], [1,2,3], [1,2,3,4], [1,2,3,4,5] ]
@@ -33,3 +43,23 @@ lista = [ [1], [1,2], [1,2,3], [1,2,3,4], [1,2,3,4,5] ]
 # 3
 # 4
 # 5
+>>> lista=[[1],[1,2],[1,2,3],[1,2,3,4],[1,2,3,4,5]]
+... for sublista in lista:
+...     for numero in sublista:
+...         print(numero)
+...
+1
+1
+2
+1
+2
+3
+1
+2
+3
+4
+1
+2
+3
+4
+5
