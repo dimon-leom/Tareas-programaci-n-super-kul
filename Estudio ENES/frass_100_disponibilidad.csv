@@ -1,0 +1,4 @@
+﻿Suelo_donante_pct,Tipo_frass,Frass_pct,masa_tratamiento_g_por_planta,masa_control_g_por_planta,estado,comparacion,n_pares,efecto_promedio_cm,DE_diferencias_cm,IC95_inf_cm,IC95_sup_cm,p
+0,Húmedo,100,50,100,Sin pares completos M1–M5; efecto no estimable,"Exploratoria: 100% frass (50 g) menos control 0% frass (100 g), dentro de R1-R6",0,,,,,
+0,Seco (65 °C),100,50,100,Sin pares completos M1–M5; efecto no estimable,"Exploratoria: 100% frass (50 g) menos control 0% frass (100 g), dentro de R1-R6",0,,,,,
+0,Autoclavado,100,50,100,Sin pares completos M1–M5; efecto no estimable,"Exploratoria: 100% frass (50 g) menos control 0% frass (100 g), dentro de R1-R6",0,,,,,

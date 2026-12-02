@@ -1,0 +1,20 @@
+﻿Revision,Resultado,Criterio o detalle
+Tratamientos de maíz,84,84 condiciones en la hoja de diseño
+Plantas asignadas,504,84 condiciones × 6 réplicas
+IDs de planta únicos en asignación,504,Sin IDs repetidos
+IDs de crecimiento únicos,504,Una fila por ID de planta
+IDs de asignación presentes en crecimiento,504,Todos deben empatar
+IDs de crecimiento sin tratamiento,0,Debe ser cero
+IDs de tratamiento sin crecimiento,0,Debe ser cero
+Alineación de réplica R1-R6,504,Debe ser igual a plantas asignadas
+Celdas factoriales completas 1–20%,75,Se esperaban 5 suelos × 3 tipos × 5 dosis = 75
+Celdas factoriales con control de suelo,Sí,Cada suelo del bloque tiene control 0% frass
+Muestras cuya masa coincide con g por muestra,504,g suelo preparado + g frass
+Muestras con componentes de suelo reconciliados,504,Suelo receptor + donante = suelo preparado (6 réplicas)
+Muestras cuya concentración de frass coincide,504,Frass / masa total calculada
+Muestras de 100 g,486,Incluye controles y factorial 1–20%
+Muestras de 50 g,18,Frass al 100%; anotado por alta densidad
+Plantas con M1 y M5 disponibles,438,Solo pares completos entran al análisis de crecimiento
+Mediciones M1–M5 faltantes,66,No se imputaron valores faltantes
+Plantas asignadas a frass 100%,18,18 plantas en las tres condiciones
+Plantas de frass 100% con M1–M5 completos,0,No se puede estimar crecimiento en esa concentración
