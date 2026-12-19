@@ -1,0 +1,105 @@
+# 1. isdigit
+def isdigit(cadena):
+    if cadena == "":
+        return False
+    for caracter in cadena:
+        if not (ord('0') <= ord(caracter) and ord(caracter) <= ord('9')):
+            return False
+    return True
+
+assert( isdigit("1234") == True )
+assert( isdigit("abcd") == False )
+assert( isdigit("123a") == False )
+assert( isdigit("12a4") == False )
+
+
+# 2. count
+def count(cadena, caracter):
+    contador = 0
+    for letra in cadena:
+        if letra == caracter:
+            contador += 1
+    return contador
+
+assert( count("hola mundo","o") == 2 )
+assert( count("hola mundo","h") == 1 )
+assert( count("hola mundo"," ") == 1 )
+assert( count("hola mundo","r") == 0 )
+assert( count("hola mundo","!") == 0 )
+assert( count("hola mundo","") == 0 )
+assert( count("","A") == 0 )
+
+
+# 3. replace
+def replace(cadena, buscar, reemplazo):
+    nueva = ""
+    for letra in cadena:
+        if letra == buscar:
+            nueva += reemplazo
+        else:
+            nueva += letra
+    return nueva
+
+assert( replace("hola","h","H") == "Hola" )
+assert( replace("hola","o","O") == "hOla" )
+assert( replace("hola","","H") == "hola" )
+assert( replace("hola","h","") == "ola" )
+assert( replace("holah","h","") == "ola" )
+
+
+# 4. modulo
+def modulo(a, b):
+    division = a / b
+    parteEntera = int(division)
+    residuo = a - parteEntera * b
+    if residuo < 0:
+        residuo = residuo + b
+    return residuo
+
+assert( modulo(2,2) == 0 )
+assert( modulo(2,3) == 2 )
+assert( modulo(2,1) == 0 )
+assert( modulo(-2,2) == 0 )
+assert( modulo(7,3) == 1 )
+
+
+# 5. complemento
+def complemento(secuencia):
+    nueva = ""
+    for letra in secuencia:
+        if letra == "A":
+            nueva += "T"
+        elif letra == "T":
+            nueva += "A"
+        elif letra == "G":
+            nueva += "C"
+        elif letra == "C":
+            nueva += "G"
+    return nueva
+
+assert( complemento("A") == "T" )
+assert( complemento("T") == "A" )
+assert( complemento("G") == "C" )
+assert( complemento("C") == "G" )
+assert( complemento("AAAA") == "TTTT" )
+assert( complemento("ATGC") == "TACG" )
+assert( complemento("") == "" )
+
+
+# 6. GCcontent
+def GCcontent(secuencia):
+    if secuencia == "":
+        return 0
+    contador = 0
+    total = 0
+    for letra in secuencia:
+        total += 1
+        if letra == "G" or letra == "C" or letra == "g" or letra == "c":
+            contador += 1
+    return contador / total
+
+assert( GCcontent("ATGC") == .5 )
+assert( GCcontent("") == 0 )
+assert( GCcontent("AAAA") == 0 )
+assert( GCcontent("ATgc") == .5 )
+assert( GCcontent("GGCC") == 1 )
