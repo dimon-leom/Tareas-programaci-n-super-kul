@@ -1,4 +1,4 @@
-# Dado el archivo fasta, hacer un programa con las siguientes funciones
+Dado el archivo fasta, hacer un programa con las siguientes funciones
 
 def quitar_salto(linea):
     limpia = ""
@@ -8,14 +8,14 @@ def quitar_salto(linea):
     return limpia
 
 
-# 1. Para todos los encabezados, lo imprima en el formato
+1. Para todos los encabezados, lo imprima en el formato
 # "Organismo <el nombre del fasta>, contig <el contenido del encabezado, sin el ">""
 def imprimir_encabezado(organismo, linea):
     contig = linea[1:]
     print("Organismo " + organismo + ", contig " + contig)
 
 
-# 2. Para cada línea de secuencia genómica, imprima su contenido de GC en el formato
+2. Para cada línea de secuencia genómica, imprima su contenido de GC en el formato
 # "GC línea <número de línea>: <GC>"
 def imprimir_gc_linea(secuencia, num_linea):
     contador = 0
@@ -31,7 +31,7 @@ def imprimir_gc_linea(secuencia, num_linea):
     print("GC línea " + str(num_linea) + ": " + str(gc))
 
 
-# 3. Para la primera secuencia de cada segmento, imprima su secuencia complementaria
+3. Para la primera secuencia de cada segmento, imprima su secuencia complementaria
 def complemento(secuencia):
     nueva = ""
     for letra in secuencia:
@@ -46,14 +46,14 @@ def complemento(secuencia):
     return nueva
 
 
-# 4. Imprima el número de línea donde encuentre el codón "ATG" en el formato
+4. Imprima el número de línea donde encuentre el codón "ATG" en el formato
 # "ATG en línea <número de línea>"
 def buscar_atg(secuencia, num_linea):
     if "ATG" in secuencia.upper():
         print("ATG en línea " + str(num_linea))
 
 
-# 5. Calcule el contenido GC total del archivo y lo imprima al final en formato
+5. Calcule el contenido GC total del archivo y lo imprima al final en formato
 # "GC total del archivo: <GC>"
 def analizar_fasta(nombre_archivo):
     organismo = ""
@@ -102,7 +102,7 @@ def analizar_fasta(nombre_archivo):
 analizar_fasta("ejemplo.fasta")
 
 
-# 6. Para el formato que te toca (Multiple Alignment Format), explicar el nombre,
+6. Para el formato que te toca (Multiple Alignment Format), explicar el nombre,
 # extensión del archivo, para qué se usa, en qué consiste (reglas) y un ejemplo.
 El formato Multiple Alignment Format también conocido como MAF (con extensión .maf) es un archivo de texto plano que se usa para guardar alineamientos múltiples de secuencias de ADN entre varias especies o genomas, así se puede comparar qué partes son iguales o cambiaron entre ellas.
 Al principio del archivo lleva un encabezado con ##maf (por ejemplo ##maf version=1) y las líneas que empiezan con # sirven para poner comentarios; los alineamientos se organizan en bloques separados por líneas en blanco.
